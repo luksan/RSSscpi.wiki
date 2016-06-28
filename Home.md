@@ -11,6 +11,7 @@ The library is a work in progress. Putting some notes here as a reminder to myse
 * Command logging via instrument.write()
   * Caller introspection via stack check
 * Method for querying MAX and MIN of parameters
+* Handle SCPI units and size prefixes
 
 Class structure
 * Instrument  
