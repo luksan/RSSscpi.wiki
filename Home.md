@@ -17,6 +17,7 @@ The library is a work in progress. Putting some notes here as a reminder to myse
 * Create a special AllChannels class with the methods of the normal Channel class, but which invokes the methods on all channels.
 * Invalidate objects when the active set changes? Indetify instrument setup?
 * TDR setup helper functions
+* Handle boolean SCPI parameters nicely
 
 Class structure
 * Instrument  
@@ -32,3 +33,5 @@ Class structure
   * WindowLayout
   * Sets (instrument setups) - save and load state
   * VNAFileSystem - :MMEM, model on the "os" module
+  * Userport - 25 pin DSUB on the back
+  * SwitchMatrix
