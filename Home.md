@@ -28,6 +28,8 @@ Class structure
     * Trace
     * Limits
     * Marker
+    * Sweep
+    * Calibration
   * Diagram
   * Settings - SCPI transfer mode, power limits, display update, preset state
   * WindowLayout
