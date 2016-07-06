@@ -11,7 +11,6 @@ The library is a work in progress. Putting some notes here as a reminder to myse
 * Command logging via instrument.write()
   * Caller introspection via stack check
 * Handle SCPI units and size prefixes
-* Take sceenshot code
 * Create a special AllChannels class with the methods of the normal Channel class, but which invokes the methods on all channels.
 * Invalidate objects when the active set changes? Indetify instrument setup?
 * TDR setup helper functions
