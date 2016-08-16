@@ -16,6 +16,7 @@ The library is a work in progress. Putting some notes here as a reminder to myse
 * TDR setup helper functions
 * Calibration helpers
 * Diagram layout helper
+* Use a fixed point representation for frequencies
 
 Class structure
 * Instrument  
