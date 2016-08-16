@@ -17,6 +17,7 @@ The library is a work in progress. Putting some notes here as a reminder to myse
 * Calibration helpers
 * Diagram layout helper
 * Use a fixed point representation for frequencies
+* Handle different transfer formats, ASCII, FLOAT32, FLOAT64. FORMat:DATA
 
 Class structure
 * Instrument  
