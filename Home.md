@@ -1,15 +1,20 @@
-Welcome to the RSSscpi wiki!
+# Welcome to the RSSscpi wiki!
 
 The library is a work in progress. Putting some notes here as a reminder to myself of future work.
 
+## Features
+
+### OPC / async operation
+Service requests are received asynchronously via a callback from the VISA library and are queued in Instrument.event_queue. 
+
+### Instrument error handling
+VISA errors are received asynchronously via a callback from the VISA library and queued in Instrument.error_queue as Instrument.Error instances. The instance contains a stack trace from the invocation of the SCPI command which generated the error, if the bad command was returned from the instrument.
+
+
+## TODO / Ideas
 * Put SCPI nodes under each concept class 
 * Model classes on the VNA buttons?
 * Enums for MAX, MIN, sweep type, etc.
-* Error status handling
-  * Optional checking after each command
-  * Optional raise error on error flag
-* Command logging via instrument.write()
-  * Caller introspection via stack check
 * Handle SCPI units and size prefixes
 * Create a special AllChannels class with the methods of the normal Channel class, but which invokes the methods on all channels.
 * Invalidate objects when the active set changes? Indetify instrument setup?
@@ -19,7 +24,7 @@ The library is a work in progress. Putting some notes here as a reminder to myse
 * Use a fixed point representation for frequencies
 * Handle different transfer formats, ASCII, FLOAT32, FLOAT64. FORMat:DATA
 
-Class structure
+## Class structure
 * Instrument  
   The root of the generated SCPI command tree. Handles SCPI logging and command formatting.
 * VNA - superclass of ZVA, ZNB
