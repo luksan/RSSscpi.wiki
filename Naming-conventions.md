@@ -3,6 +3,7 @@ Class instantiation (__init__ call chain) shall not perform SCPI queries.
 * Class methods shall be named verb_noun()
 * Class SCPI attributes must have both read and write form
 * Booleans shall have "is", "has", or similar in the name
+* Attributes with SCPIcapitalization are reserved for SCPICmdNodes
 
 Try to use similar terminology as the underlying SCPI commands, unless it's cludgey.
 
