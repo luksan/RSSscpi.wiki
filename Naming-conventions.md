@@ -9,7 +9,7 @@ Try to use similar terminology as the underlying SCPI commands, unless it's clud
 
 Synonyms to be considered
 * active, enabled, state
-* visible, displayed, show(n)
+* visible, displayed, show(n), hidden
 * 
 
 ## Random internet quotes
