@@ -1,0 +1,17 @@
+> try to use noun_adj because it conforms to what I use for functions. When I write functions I tend to use verb_noun_adj, for instance: 
+
+http://softwareengineering.stackexchange.com/questions/33532/naming-conventions-for-variables
+>     Variables represent objects in the real world, so they should be named with a noun.
+>     Types represent categories of objects in the real world, so they, too, should be named with a noun.
+>     Functions and methods represent actions in the real world, so they should be named with a verb.
+>     Booleans should have an "is", "has", "must be" or something alike in their names. This is true for both boolean variables and functions/methods returning booleans.
+>     Don't encode types in names. Over the course of a decade of adding features and fixing bugs, types often change. It's clumsy, error-prone, and often quite impossible to change variable names accordingly.
+>     Avoid abbreviations except where they are really obvious and very common. (Yes, I know this one's quite fuzzy. Still, it had to be said.)
+
+
+## Naming convention resources
+https://www.python.org/dev/peps/pep-0008/
+http://softwareengineering.stackexchange.com/questions/119345/meaningful-concise-method-naming-guidelines
+http://softwareengineering.stackexchange.com/questions/184862/how-to-name-a-variable-when-the-word-is-both-a-noun-and-a-verb
+http://softwareengineering.stackexchange.com/questions/33532/naming-conventions-for-variables
+http://stackoverflow.com/questions/36504357/should-variable-names-have-adjectives-before-or-after-the-noun
