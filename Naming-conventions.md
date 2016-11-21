@@ -1,3 +1,18 @@
+Class instantiation (__init__ call chain) shall not perform SCPI queries.
+
+* Class methods shall be named verb_noun()
+* Class SCPI attributes must have both read and write form
+* Booleans shall have "is", "has", or similar in the name
+
+Try to use similar terminology as the underlying SCPI commands, unless it's cludgey.
+
+Synonyms to be considered
+* active, enabled, state
+* visible, displayed, show(n)
+* 
+
+## Random internet quotes
+
 > try to use noun_adj because it conforms to what I use for functions. When I write functions I tend to use verb_noun_adj, for instance: 
 
 http://softwareengineering.stackexchange.com/questions/33532/naming-conventions-for-variables
