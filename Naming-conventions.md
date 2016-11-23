@@ -4,6 +4,7 @@ Class instantiation (__init__ call chain) shall not perform SCPI queries.
 * Class SCPI attributes must have both read and write form
 * Booleans shall have "is", "has", or similar in the name
 * Attributes with SCPIcapitalization are reserved for SCPICmdNodes
+* Methods named get_...() shall not change instrument state, and preferably not invoke SCPI queries. use query_...() in such a case.
 
 Try to use similar terminology as the underlying SCPI commands, unless it's cludgey.
 
@@ -12,6 +13,14 @@ Synonyms to be considered
 * visible, displayed, show(n), hidden
 * create, add, make, (insert)
 * delete, remove, erase
+
+## Bad names
+* make_active() -> set_active?, make_trace_active(), select_trace()
+* enabled (should be is_enabled)
+* Sweep.step (what does this attribute do??)
+* delete() -> delete_trace()
+* Trace.is_active() + Trace.make_active(). is_active indicates an attribute, not method. check_if_active() ??
+We can't have an is_active attribute, since is_active = False doesn't work.
 
 ## Random internet quotes
 
