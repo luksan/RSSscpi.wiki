@@ -35,6 +35,11 @@ http://softwareengineering.stackexchange.com/questions/33532/naming-conventions-
 >     Avoid abbreviations except where they are really obvious and very common. (Yes, I know this one's quite fuzzy. Still, it had to be said.)
 
 
+    Use Add when an existing item is going to be added to a target, Use Create when a new item is being created and added to a target.
+    Use Remove when an existing item is going to be removed from a target, Use delete when an item is going to be removed permanently.
+    Pair AddXXX methods with RemoveXXX and Pair CreateXXX methods with DeleteXXX methods, but do not mix them.
+
+
 ## Naming convention resources
 * https://www.python.org/dev/peps/pep-0008/
 * http://softwareengineering.stackexchange.com/questions/119345/meaningful-concise-method-naming-guidelines
