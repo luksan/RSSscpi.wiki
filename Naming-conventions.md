@@ -27,8 +27,8 @@ http://softwareengineering.stackexchange.com/questions/33532/naming-conventions-
 
 
 ## Naming convention resources
-https://www.python.org/dev/peps/pep-0008/
-http://softwareengineering.stackexchange.com/questions/119345/meaningful-concise-method-naming-guidelines
-http://softwareengineering.stackexchange.com/questions/184862/how-to-name-a-variable-when-the-word-is-both-a-noun-and-a-verb
-http://softwareengineering.stackexchange.com/questions/33532/naming-conventions-for-variables
-http://stackoverflow.com/questions/36504357/should-variable-names-have-adjectives-before-or-after-the-noun
+* https://www.python.org/dev/peps/pep-0008/
+* http://softwareengineering.stackexchange.com/questions/119345/meaningful-concise-method-naming-guidelines
+* http://softwareengineering.stackexchange.com/questions/184862/how-to-name-a-variable-when-the-word-is-both-a-noun-and-a-verb
+* http://softwareengineering.stackexchange.com/questions/33532/naming-conventions-for-variables
+* http://stackoverflow.com/questions/36504357/should-variable-names-have-adjectives-before-or-after-the-noun
