@@ -1,3 +1,5 @@
+Change the version in setup.py and add a Git tag. Then
+
     python setup.py sdist
     python setup.py bdist_wheel
     twine upload dist/*
