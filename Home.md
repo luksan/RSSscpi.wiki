@@ -12,6 +12,7 @@ VISA errors are received asynchronously via a callback from the VISA library and
 
 
 ## TODO / Ideas
+* Command line interface to connect to instrument for debug -> object in Python console
 * Put SCPI nodes under each concept class 
 * Model classes on the VNA buttons?
 * Enums for MAX, MIN, sweep type, etc.
